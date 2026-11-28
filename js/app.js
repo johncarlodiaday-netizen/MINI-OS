@@ -1,11 +1,4 @@
 /* ============================================================================
-   Story Kernel - js/app.js
-   User interface: controls, the Time Machine and rendering.
-   Skin: Busy Computer Laboratory / Print Station.
-   ITEC 55 Platform Technologies, Cavite State University.
-   Author / submitter: John Carlo B. Diaday, BSIT 2-4.
-   Interface built with AI assistance (Claude); see the AI-Use Disclosure in the manual.
-
    This file never changes a process by itself. It calls the engine (js/engine.js)
    and r() only draws the state object S.
    ============================================================================ */
@@ -110,7 +103,7 @@ function reset() {
 function sys(i) {
   const logLines = S.log.length;
   SYS[i]();
-  if (S.log.length === logLines) return;      // nothing happened (e.g. yield on a job that is not running)
+  if (S.log.length === logLines) return;      // nothing happened 
   S.irq.sys++;
   S.mode = 'K';
   save();
@@ -121,7 +114,7 @@ function resolveDeadlock() {
   save();
 }
 
-/** Benchmark: every algorithm on every workload, run headless with the same engine. */
+/** Benchmark */
 function benchmark() {
   let html = '<table><tr><th>Workload<th>Algorithm<th>Avg wait<th>Avg turnaround<th>Avg response<th>Switches';
   for (const w in W) {
