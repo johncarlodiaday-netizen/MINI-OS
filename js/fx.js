@@ -1,4 +1,4 @@
-/* ============================================================================
+/* 
    Story Kernel - js/fx.js
    Light / dark theme toggle and the animations that play while the
    simulation runs.
@@ -9,7 +9,7 @@
    app.js) and, after every render, decorates the DOM that r() just drew:
    it compares the new state S with the previous one and adds CSS classes
    (see css/effects.css) for whatever changed.
-   ============================================================================ */
+*/
 'use strict';
 
 (function () {
