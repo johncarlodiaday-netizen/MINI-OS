@@ -1,7 +1,7 @@
-/* ============================================================================
+/*
    This file never changes a process by itself. It calls the engine (js/engine.js)
    and r() only draws the state object S.
-   ============================================================================ */
+*/
 'use strict';
 
 const $ = id => document.getElementById(id);
