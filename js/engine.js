@@ -1,7 +1,4 @@
-/* ============================================================================
-   Story Kernel - js/engine.js (skin: Busy Computer Laboratory / Print Station)
-   Core logic: the simulated operating system.
-
+/* 
    The engine works only on the state object S. It never touches the page;
    app.js renders S and calls the functions below.
 
@@ -31,7 +28,7 @@
      irq    interrupt counters {timer, io, sys}
 
    S and sel are globals owned by app.js; they are not declared here.
-   ============================================================================ */
+*/
 'use strict';
 
 /* ---------------------------------------------------------------------------
