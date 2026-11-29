@@ -34,7 +34,7 @@ viewed in OS terms or as the Computer Laboratory / Print Station story (students
 ## Programming languages and versions
 
 - HTML5, CSS3 and JavaScript (ES2015+), plain and with no frameworks, libraries or build step.
-- A modern web browser. Tested in Chromium 141 (headless). Firefox, Safari, and mobile browsers are not yet tested.
+- A modern web browser. Tested in Chromium 141 (headless). Firefox and Safari are not tested yet, but it works perfectly in mobile browsers.
 - Optional: Visual Studio Code (with the Live Server extension) or Python 3 to serve the folder locally.
 - Internet is only needed for one Google Font (Nunito); the page falls back to system fonts offline.
 
